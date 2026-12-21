@@ -18,7 +18,7 @@ Match 3D view turns the heart to face the cut plane.
 Structure list. Each view lists the structures in the slice, with a short "what to look for" and technique tips.
 Real scans tab. Each view has scanner images from the VisualSonics guides for side-by-side comparison.
 
-# Credits and image rights
+## Credits and image rights
 
 The "Real scans" images are cropped from these guides by FUJIFILM VisualSonics, Inc.:
 
