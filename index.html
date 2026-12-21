@@ -136,6 +136,7 @@ table.nv th{color:var(--muted);font-weight:700}
 #refBox figcaption{font-size:13px;color:#c5ced6;margin-top:5px}
 #refBox figcaption small{display:block;color:var(--muted);font-size:11.5px;margin-top:2px}
 .hide{display:none!important}
+#credit{position:absolute;left:14px;bottom:10px;font-size:11.5px;color:var(--muted);pointer-events:none;letter-spacing:.01em}
 
 @media (max-width:860px){
   body.has-us #stagewrap{right:0;bottom:54vh}
@@ -148,7 +149,9 @@ table.nv th{color:var(--muted);font-weight:700}
   .vbtn{width:auto;white-space:nowrap;flex:none;border-color:var(--line)}
   #agebox .ticks,#ageNote,#ageMeta,#agebox details{display:none}
   body.has-us #modes{display:none}
-  #tools{bottom:6px;padding:4px 6px;flex-wrap:nowrap;gap:4px}
+  #tools{bottom:22px;padding:4px 6px;flex-wrap:nowrap;gap:4px}
+  #credit{left:0;right:0;bottom:4px;text-align:center;font-size:10.5px}
+  body.has-us #credit{display:none}
   #tools label,#tSpin{display:none}
   .sw{padding:5px 8px 5px 6px;font-size:12.5px}
   .btn{padding:5px 8px;font-size:12.5px}
@@ -189,6 +192,7 @@ table.nv th{color:var(--muted);font-weight:700}
   </div>
 </div>
 
+<div id="credit">Created by Brandon Trejo | Version 1.0 | 2026</div>
 <aside id="us" aria-label="Ultrasound view">
   <div class="ush">
     <div><h2 id="usTitle"></h2><p id="usProbe"></p></div>
