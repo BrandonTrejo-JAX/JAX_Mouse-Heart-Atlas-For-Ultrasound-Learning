@@ -4,7 +4,7 @@ An interactive 3D mouse heart for learning echocardiography views. Rotate the he
 
 Everything runs in the browser from a single HTML file. There is nothing to install or build.
 
-# What it does
+## What it does
 
 3D heart. A smooth, lifelike mouse heart with all four chambers, the great vessels and the aortic arch with its branches. Drag to rotate, scroll or pinch to zoom.
 Blood flow. Animated arrows follow the real flow paths: blue for deoxygenated blood (cavae, right heart, pulmonary artery) and red for oxygenated blood (pulmonary veins, left heart, aorta). Turn them on or off at any time, including inside a cut view.
